@@ -1,0 +1,45 @@
+*{
+    background-color: rgb(234, 199, 139);
+}
+
+.head{
+    display: flex;
+    gap: 90px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #020617;
+}
+
+/* Navbar */
+.head {
+  background: #2563eb;
+  padding: 15px;
+}
+
+.head a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.head a:hover {
+  text-decoration: underline;
+}
+
+/* About Page */
+.about-container {
+  padding: 40px;
+}
+
+.about-container h1 {
+  color: #1e40af;
+}
+
+.about-container p {
+  font-size: 25px;
+  color: #334155;
+}
